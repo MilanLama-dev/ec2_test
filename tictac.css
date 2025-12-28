@@ -1,0 +1,38 @@
+.container{
+    width: auto;
+    height: 900px;
+    justify-items: center;
+}
+
+.grid{
+    padding-top: 200px;
+}
+
+.column{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.row{
+    display: flex;
+}
+
+.restart{
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.restart .re{
+    width: 120px;
+    height: 40px;
+    font-size: 20px;
+}
